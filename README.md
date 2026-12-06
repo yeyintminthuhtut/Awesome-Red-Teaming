@@ -159,6 +159,7 @@ Table of Contents
 * [Dumping Domain Password Hashes](https://pentestlab.blog/2018/07/04/dumping-domain-password-hashes/)
   
 ## [↑](#table-of-contents) Discovery
+* [cisa-kev-nvd-cve-vulnerability-mcp](https://www.mcpstamp.com/free-servers/cisa-kev-nvd-cve-vulnerability-mcp/) - Open MCP server for querying CISA Known Exploited Vulnerabilities and NVD CVE data.
 * [Red Team Operating in a Modern Environment](https://www.owasp.org/images/4/4b/Red_Team_Operating_in_a_Modern_Environment.pdf)
 * [My First Go with BloodHound](https://blog.cobaltstrike.com/2016/12/14/my-first-go-with-bloodhound/)
 * [Introducing BloodHound](https://wald0.com/?p=68)
